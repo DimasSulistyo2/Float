@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">Float</string>
+    <string name="hello_world">Hello world!</string>
+    <string name="action_settings">Settings</string>
+    <string name="stage">Stage</string>
+    <string name="level">Level</string>
+    <string name="Menu_Level_2">2</string>
+    <string name="Menu_Level_3">3</string>
+    <string name="Menu_Level_4">4</string>
+    <string name="Menu_Level_5">5</string>
+
+    <style name="ButtonText">
+        <item name="android:layout_width">50dp</item>
+        <item name="android:layout_height">40dp</item>
+        <item name="android:textColor">#FAF0D7</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:typeface">monospace</item>
+        <item name="android:background">#468B97</item>
+        <item name="android:layout_marginTop">10dp</item>
+    </style>
+
+
+    <string name="Level_2_Stage_1">1</string>
+    <string name="Level_2_Stage_2">2</string>
+    <string name="Level_2_Stage_3">3</string>
+    <string name="Level_2_Stage_4">4</string>
+    <string name="Level_2_Stage_5">5</string>
+    <string name="Level_2_Stage_6">6</string>
+    <string name="Level_2_Stage_7">7</string>
+    <string name="Level_2_Stage_8">8</string>
+    <string name="Level_2_Stage_9">9</string>
+    <string name="Level_2_Stage_10">10</string>
+    <string name="Level_2_Stage_11">11</string>
+    <string name="Level_2_Stage_12">12</string>
+    <string name="Level_2_Stage_13">13</string>
+    <string name="Level_2_Stage_14">14</string>
+    <string name="Level_2_Stage_15">15</string>
+    <string name="Level_3_Stage_1">1</string>
+    <string name="Level_3_Stage_2">2</string>
+    <string name="Level_3_Stage_3">3</string>
+    <string name="Level_3_Stage_4">4</string>
+    <string name="Level_3_Stage_5">5</string>
+    <string name="Level_3_Stage_6">6</string>
+    <string name="Level_3_Stage_7">7</string>
+    <string name="Level_3_Stage_8">8</string>
+    <string name="Level_3_Stage_9">9</string>
+    <string name="Level_3_Stage_10">10</string>
+    <string name="Level_3_Stage_11">11</string>
+    <string name="Level_3_Stage_12">12</string>
+    <string name="Level_3_Stage_13">13</string>
+    <string name="Level_3_Stage_14">14</string>
+    <string name="Level_3_Stage_15">15</string>
+    <string name="Level_4_Stage_1">1</string>
+    <string name="Level_4_Stage_2">2</string>
+    <string name="Level_4_Stage_3">3</string>
+    <string name="Level_4_Stage_4">4</string>
+    <string name="Level_4_Stage_5">5</string>
+    <string name="Level_4_Stage_6">6</string>
+    <string name="Level_4_Stage_7">7</string>
+    <string name="Level_4_Stage_8">8</string>
+    <string name="Level_4_Stage_9">9</string>
+    <string name="Level_5_Stage_1">1</string>
+    <string name="Level_5_Stage_2">2</string>
+    <string name="Level_5_Stage_3">3</string>
+    <string name="Level_5_Stage_4">4</string>
+    <string name="Level_5_Stage_5">5</string>
+
+    <string name="Score_3_7">0</string>
+    <string name="preference_key">com.basic.floatbasic.PREFERENCES</string>
+</resources>

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.basic.floatbasic">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_icon"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <activity
+            android:name=".Menu_Main"
+            android:exported="true"
+            android:theme="@android:style/Theme.Holo.Light.NoActionBar" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        
+        <activity
+            android:name=".Menu_Level_2"
+            android:theme="@android:style/Theme.Holo.Light.NoActionBar" >
+        </activity>
+        <activity
+            android:name=".Menu_Level_3"
+            android:theme="@android:style/Theme.Holo.Light.NoActionBar" >
+        </activity>
+	<activity
+            android:name=".Menu_Level_4"
+            android:theme="@android:style/Theme.Holo.Light.NoActionBar" >
+        </activity>
+	<activity
+            android:name=".Menu_Level_5"
+            android:theme="@android:style/Theme.Holo.Light.NoActionBar" >
+        </activity>
+        
+        <activity
+            android:name=".Level_2_Stage_1" >
+        </activity>
+        <activity
+            android:name=".Level_2_Stage_2" >
+        </activity>
+        <activity
+            android:name=".Level_2_Stage_3" >
+        </activity>
+        <activity
+            android:name=".Level_2_Stage_4" >
+        </activity>
+        <activity
+            android:name=".Level_2_Stage_5" >
+        </activity>
+        <activity android:name=".Level_2_Stage_6" >
+        </activity>
+        <activity android:name=".Level_2_Stage_7" >
+        </activity>
+        <activity android:name=".Level_2_Stage_8" >
+        </activity>
+        <activity android:name=".Level_2_Stage_9" >
+        </activity>
+        <activity android:name=".Level_2_Stage_10" >
+        </activity>
+        <activity android:name=".Level_2_Stage_11" >
+        </activity>
+        <activity android:name=".Level_2_Stage_12" >
+        </activity>
+        <activity android:name=".Level_2_Stage_13" >
+        </activity>
+        <activity android:name=".Level_2_Stage_14" >
+        </activity>
+        <activity android:name=".Level_2_Stage_15" >
+        </activity>
+        <activity android:name=".Level_3_Stage_1" >
+        </activity>
+        <activity android:name=".Level_3_Stage_2" >
+        </activity>
+        <activity android:name=".Level_3_Stage_3" >
+        </activity>
+        <activity android:name=".Level_3_Stage_4" >
+        </activity>
+        <activity android:name=".Level_3_Stage_5" >
+        </activity>
+        <activity android:name=".Level_3_Stage_6" >
+        </activity>
+        <activity android:name=".Level_3_Stage_7" >
+        </activity>
+        <activity android:name=".Level_3_Stage_8" >
+        </activity>
+        <activity android:name=".Level_3_Stage_9" >
+        </activity>
+        <activity android:name=".Level_3_Stage_10" >
+        </activity>
+        <activity android:name=".Level_3_Stage_11" >
+        </activity>
+        <activity android:name=".Level_3_Stage_12" >
+        </activity>
+        <activity android:name=".Level_3_Stage_13" >
+        </activity>
+        <activity android:name=".Level_3_Stage_14" >
+        </activity>
+        <activity android:name=".Level_3_Stage_15" >
+        </activity>
+	<activity android:name=".Level_4_Stage_1" >
+        </activity>
+	<activity android:name=".Level_4_Stage_2" >
+        </activity>
+        <activity android:name=".Level_4_Stage_3" >
+        </activity>
+        <activity android:name=".Level_4_Stage_4" >
+        </activity>
+	<activity android:name=".Level_4_Stage_5" >
+        </activity>
+	<activity android:name=".Level_4_Stage_6" >
+        </activity>
+	<activity android:name=".Level_4_Stage_7" >
+        </activity>
+	<activity android:name=".Level_4_Stage_8" >
+        </activity>
+	<activity android:name=".Level_4_Stage_9" >
+        </activity>
+	<activity android:name=".Level_5_Stage_1" >
+        </activity>
+	<activity android:name=".Level_5_Stage_2" >
+        </activity>
+	<activity android:name=".Level_5_Stage_3" >
+        </activity>
+	<activity android:name=".Level_5_Stage_4" >
+        </activity>
+	<activity android:name=".Level_5_Stage_5" >
+        </activity>
+    </application>
+
+</manifest>
